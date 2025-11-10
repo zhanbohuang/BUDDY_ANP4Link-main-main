@@ -1,0 +1,4 @@
+========== RegularTilling.TRIANGULAR 实验结果汇总 ==========
+
+模型: BUDDY, 评估指标: AUC, 最大跳数: 2
+

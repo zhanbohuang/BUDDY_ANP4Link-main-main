@@ -1,0 +1,3 @@
+batch_size,lr,testbs,inter,intra,total_edges,original_score,perturbed_score,is_best
+1024,0.001,2048,0.1,0.5,7000,False
+2048,0.001,2048,0.1,0.5,7000,False
